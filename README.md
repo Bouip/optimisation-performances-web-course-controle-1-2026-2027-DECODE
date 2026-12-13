@@ -94,4 +94,4 @@ Once the execice is done, you will do a Pull Request from the Github page of you
 
 The title of your Pull Request must contain your name, you firstname and you class.
 
-You will then submit the link of your Pull Request in the Moodle app.
+You will then submit the link of your Pull Request in the Codex app.
